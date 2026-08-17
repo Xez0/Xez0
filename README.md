@@ -1,59 +1,84 @@
 # xez0
 
-> Memorable developer positioning.
+> Full-Stack Developer & Cyber Security Enthusiast.
 
-**Theme:** GitHub · **Style:** Creative · **Agent:** Full-Stack Engineer
+**Theme:** GitHub · **Style:** Creative & Security-Oriented · **Focus:** Full-Stack, Network Security & Automation
+
+---
 
 ## Header
-> Editing this section in the inspector.
-Hi, I'm **xez0**. This README is tuned for **personal brand** with a GitHub visual system.
+
+Hi, I'm **xez0**. I build modern web applications with a strong focus on cyber security, network architecture, process isolation, and systems automation.
+
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/hero?username=xez0&theme=github-dark&mode=light" />
     <img src="https://www.gitskins.com/api/section/hero?username=xez0&theme=github-dark" alt="xez0 hero section" />
   </picture>
 </p>
+
+---
+
 ## About Me
-Shapes the short profile story and positioning.
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/about?username=xez0&theme=github-dark&mode=light" />
-    <img src="https://www.gitskins.com/api/section/about?username=xez0&theme=github-dark" alt="xez0 about section" />
-  </picture>
-</p>
+
+Undergraduate Informatics Engineering student exploring the intersection between robust full-stack engineering and cyber security. Experienced in security evaluations inside isolated virtual environments, network segmentation, secure remote protocols, and backend system architecture.
+
+* **Cyber Security & Networking:** Security testing in Parrot OS / VirtualBox, segmented network design (Cisco Packet Tracer), SSH hardening, and tunneling protocols.
+* **Systems & Process Isolation:** Sandboxed process orchestration (Sandboxie-Plus), automation wrappers, and server management.
+* **Full-Stack & Web Engineering:** Reactive, high-performance web applications using Next.js, React, TypeScript, and Tailwind CSS.
+
+---
+
 ## Skills
-Selected stack and skill badges will be generated from the GitHub profile and README strategy.
+
+**Languages:**  
+TypeScript · JavaScript · Python · Java · C/C++ · HTML5/CSS3
+
+**Cyber Security & Systems:**  
+Parrot OS · Network Architecture & Security (Cisco Packet Tracer) · Remote Access & SSH Hardening · VirtualBox · Sandboxing (Sandboxie-Plus) · Web3 / Smart Contract Security
+
+**Frameworks & Full-Stack:**  
+Next.js · React · Node.js · Express · Tailwind CSS · REST APIs
+
+**Databases & Infrastructure:**  
+Linux (VPS / Server Administration) · MongoDB Atlas · MS SQL Server · Deno Deploy · Git
+
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stack?username=xez0&theme=github-dark&mode=light" />
     <img src="https://www.gitskins.com/api/section/stack?username=xez0&theme=github-dark" alt="xez0 stack section" />
   </picture>
 </p>
-## GitHub Stats
-GitSkins stat widgets will use the **GitHub** theme.
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stats?username=xez0&theme=github-dark&mode=light" />
-    <img src="https://www.gitskins.com/api/section/stats?username=xez0&theme=github-dark" alt="xez0 stats section" />
-  </picture>
-</p>
-## Projects
-Highlights repositories as proof of work.
+
+---
+
+## Projects & Focus Areas
+
+* **Security & Network Architecture:** Multi-segment network blueprints, mesh topology design, and remote access protocol evaluations.
+* **Process Isolation & Automation:** Python-based automation wrappers, headless multi-instance management, and tunnel bridging.
+* **Web Engineering & Interactive Tools:** Visual simulation algorithms (Canvas), media platforms, and responsive PWAs.
+
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/projects?username=xez0&theme=github-dark&mode=light" />
     <img src="https://www.gitskins.com/api/section/projects?username=xez0&theme=github-dark" alt="xez0 projects section" />
   </picture>
 </p>
-## Heatmap
-Animated year-long contribution calendar.
+
+---
+
 ## Connect
-Contact and social links will appear here.
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/social?username=xez0&theme=github-dark&mode=light" />
-    <img src="https://www.gitskins.com/api/section/social?username=xez0&theme=github-dark" alt="xez0 social section" />
-  </picture>
+
+<p>
+  <strong>Website:</strong> <a href="https://xezz.dev">xezz.dev</a> · 
+  <strong>Email:</strong> <a href="mailto:xez@xezz.dev">xez@xezz.dev</a>
 </p>
 
-<!-- Sections: Header, About Me, Skills, GitHub Stats, Projects, Heatmap, Connect -->
+<p align="center">
+  <a href="https://xezz.dev">
+    <picture>
+      <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/social?username=xez0&theme=github-dark&website=xezz.dev&email=xez%40xezz.dev&mode=light" />
+      <img src="https://www.gitskins.com/api/section/social?username=xez0&theme=github-dark&website=xezz.dev&email=xez%40xezz.dev" alt="xez0 social section" />
+    </picture>
+  </a>
+</p>
